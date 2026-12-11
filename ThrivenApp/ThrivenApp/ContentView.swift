@@ -22,6 +22,7 @@ struct ContentView: View {
                     Spacer()
                 }
                 .padding(.top, 50)
+                
                 VStack{
                     
                     Spacer()
@@ -61,7 +62,7 @@ struct ContentView: View {
                 }
                 .buttonStyle(.borderedProminent)
                 .tint(.darkBlue)
-                .padding(.bottom,50)
+                .padding(.bottom,80)
                 
                 
             }
